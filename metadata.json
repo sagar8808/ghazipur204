@@ -1,0 +1,6 @@
+{
+  "name": "Pixel Resizer",
+  "description": "Resize, compress, convert, crop, and optimize images locally on-device with bulk ZIP export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
